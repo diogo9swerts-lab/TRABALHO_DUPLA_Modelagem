@@ -1,21 +1,19 @@
-# TÍTULO DO PROJETO
+# Policial da SWAT dançando -
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
-`Disciplina: NOME DA DISCIPLINA`
+`Disciplina: Modelagem 3D`
 
-`20XX - Semestre XX`
+`2026 - Semestre 2`
 
 ## Integrantes
 
-- Jeff Bezos (Usuário GitHub - E-mail GitHub)
-- Bill Gates (Usuário GitHub - E-mail GitHub)
-- Larry Ellison (Usuário GitHub - E-mail GitHub)
-- Mark Zuckerberg (Usuário GitHub - E-mail GitHub)
+- Diogo Swerts Felipe (diogo9swerts-lab diogo9swerts@gmail.com)
+- Miguel Marques Ramos (MiguelMR007 migmarques007@gmail.com)
 
 ## Professor
 
-- Mestre Yoda
+- Will Machado
 
 <BR/>
 <i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>

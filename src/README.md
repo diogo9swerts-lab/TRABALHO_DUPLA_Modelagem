@@ -1,10 +1,10 @@
 # Instruções de utilização
 
-Caso seu grupo desenvolva uma solução, vocês deverão apresentar nesta seção, todo o detalhamento para utilização/execução da mesma.
+[text](../../../Downloads/AnimacaoDupla.blend)
 
 ## Instalação do Site
 
-O site em HTML/CSS/JS é um projeto estático, logo pode ser utilizado tanto em servidores...
+[text](<../../../Downloads/Biso_video_no_watermark_mixamo (1).fbx>)
 
 ## Histórico de versões
 
